@@ -2,8 +2,9 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 10/18/22
-v1.2.87
-- Refactoring
+v1.2.89
+- Changed divs to be created dynamically, saving file size
+- Added WIP inc/dec buttons for changing size of button array
 
 10/17/22
 v1.2.83:
