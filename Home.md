@@ -2,8 +2,8 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 10/18/22
-v1.2.86
-- Cancelling confirmation of default button setting will no longer refresh the page like it would if you cleared defaults
+v1.2.87
+- Refactoring
 
 10/17/22
 v1.2.83:
