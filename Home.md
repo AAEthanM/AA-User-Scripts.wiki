@@ -2,7 +2,7 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 10/19/22
-v1.2.90:
+v1.2.91:
 - Fixed edit-mode-breaking bug involving invisible WIP buttons
 
 10/18/22
