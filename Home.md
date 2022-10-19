@@ -1,8 +1,12 @@
 Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
+10/19/22
+v1.2.90:
+- Fixed edit-mode-breaking bug involving invisible WIP buttons
+
 10/18/22
-v1.2.89
+v1.2.89:
 - Changed divs to be created dynamically, saving file size
 - Added WIP inc/dec buttons for changing size of button array
 
