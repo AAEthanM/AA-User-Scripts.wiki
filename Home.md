@@ -1,6 +1,7 @@
 Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
+
 10/20/22
 v1.3.02:
 - Added support for more than 24 buttons
