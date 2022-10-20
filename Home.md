@@ -1,6 +1,10 @@
 Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
+10/20/22
+v1.3.02:
+- Added support for more than 24 buttons
+
 10/19/22
 v1.2.91:
 - Fixed edit-mode-breaking bug involving invisible WIP buttons
