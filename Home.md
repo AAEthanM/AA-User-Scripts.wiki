@@ -2,6 +2,12 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+10/27/22
+v1.3.4:
+- Added comments across script for readability
+- Reduced repetitive value setting, dynamic approach to save file size
+- Reordered script for readability
+
 10/20/22
 v1.3.03:
 - Added support for more than 24 buttons
