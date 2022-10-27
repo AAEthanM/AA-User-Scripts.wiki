@@ -2,7 +2,8 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
-v1.3.41, 10/27/22:
+v1.3.42, 10/27/22:
+- Fixed bug where a popup will grey out everything but buttons
 - Added comments across script for readability
 - Reduced repetitive value setting, dynamic approach to save file size
 - Reordered script for readability
