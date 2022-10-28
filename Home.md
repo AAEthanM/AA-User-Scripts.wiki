@@ -2,7 +2,7 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
-v1.3.43 10/28/22:
+v1.3.44 10/28/22:
 - Fixed bug where changing a button doesn't actually process any data
 
 v1.3.42, 10/27/22:
