@@ -2,8 +2,10 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
-v1.3.44 10/28/22:
+v1.3.45 10/28/22:
 - Fixed bug where changing a button doesn't actually process any data
+- Fixed bug where starting tool for the first time will break the layout
+- Incorrect error message received when adding more buttons (bad button entry mistaken for WIP error message)
 
 v1.3.42, 10/27/22:
 - Fixed bug where a popup will grey out everything but buttons
