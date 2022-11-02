@@ -2,6 +2,10 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+v1.3.5 11/2/22:
+- Changed how removing buttons works, removed buttons are fully deleted to be replaced with a prompted button
+- Added support for WIP button suggestion functionality
+
 v1.3.45 10/28/22:
 - Fixed bug where changing a button doesn't actually process any data
 - Fixed bug where starting tool for the first time will break the layout
