@@ -2,7 +2,7 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
-v1.4.17 11/3/22:
+v1.4.18 11/3/22:
 - Added suggested button support with button to clear counter data
 - Made button suggestions clickable links
 - Fixed an issue where more than 5 button suggestions are shown
