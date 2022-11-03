@@ -2,6 +2,9 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+v1.4.12 11/3/22:
+- Added suggested button support with button to clear counter data
+
 v1.3.5 11/2/22:
 - Changed how removing buttons works, removed buttons are fully deleted to be replaced with a prompted button
 - Added support for WIP button suggestion functionality
