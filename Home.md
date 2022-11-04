@@ -2,6 +2,9 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+v1.4.20 11/4/22:
+- Fixed button ignoring not working when formatted like a link
+
 v1.4.18 11/3/22:
 - Added suggested button support with button to clear counter data
 - Made button suggestions clickable links
