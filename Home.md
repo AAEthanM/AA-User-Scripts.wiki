@@ -2,6 +2,9 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+v1.4.22 11/7/22:
+- Added button to add current page to list of buttons, provided the page is not already contained in the button list
+
 v1.4.21 11/4/22:
 - Fixed button ignoring not working when formatted like a link
 - Fixed issue where certain un-viable links will flood the suggestion list making it unreadable
