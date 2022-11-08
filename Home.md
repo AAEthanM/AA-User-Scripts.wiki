@@ -2,6 +2,9 @@ Welcome to the AA-Quick-Nav wiki!
 
 Changelog:
 
+v1.4.31 11/8/22
+- Changed hosted link to match other user scripts being added, naming consistency
+
 v1.4.23 11/7/22:
 - Added button to add current page to list of buttons, provided the page is not already contained in the button list
 - Fixed Add Current Page button to exclude static buttons
