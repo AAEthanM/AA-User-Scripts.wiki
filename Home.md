@@ -1,6 +1,6 @@
-Welcome to the AA-Quick-Nav wiki!
+Welcome to the AA-User-Scripts wiki!
 
-Changelog:
+Quick Nav Changelog:
 
 v1.4.31 11/8/22
 - Changed hosted link to match other user scripts being added, naming consistency
