@@ -2,7 +2,10 @@ Welcome to the AA-User-Scripts wiki!
 
 Quick Nav Changelog:
 
-v1.4.32 11/8/22
+v1.4.40 11/9/22:
+- Fixed additional handling of other bad data across updates
+
+v1.4.32 11/8/22:
 - Changed hosted link to match other user scripts being added, naming consistency
 - Fixed handling of bad JSON data
 
