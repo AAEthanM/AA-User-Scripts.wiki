@@ -2,8 +2,9 @@ Welcome to the AA-User-Scripts wiki!
 
 Quick Nav Changelog:
 
-v1.4.31 11/8/22
+v1.4.32 11/8/22
 - Changed hosted link to match other user scripts being added, naming consistency
+- Fixed handling of bad JSON data
 
 v1.4.23 11/7/22:
 - Added button to add current page to list of buttons, provided the page is not already contained in the button list
